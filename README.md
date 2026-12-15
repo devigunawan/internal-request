@@ -30,3 +30,8 @@ npm run dev
 Jalankan file di `supabase/migrations/` berurutan di project Supabase (SQL editor atau `supabase db push`).
 
 Uji lokal: `PGHOST=... PGPORT=... PGUSER=postgres ./supabase/tests/run.sh`
+
+## Online
+- Supabase project: `internal-request` (ap-southeast-1). Kunci publik ada di `web/.env.production`.
+- Hosting web (gratis, repo tetap private): impor repo ini di Vercel, set **Root Directory** = `web`, framework Vite. Build: `npm run build`, output `dist`.
+- Setelah web online, isi URL-nya di Supabase: Authentication → URL Configuration → Site URL.

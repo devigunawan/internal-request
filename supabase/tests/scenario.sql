@@ -30,7 +30,7 @@ reset role;
 
 -- Budi: IR konsumtif
 set role authenticated; set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000002';
-insert into ir_headers(purpose) values ('ATK bulanan IT');
+insert into ir_headers(purpose) values ('ATK bulanan IT') returning id;
 insert into ir_items(ir_id,item_name,qty,est_price,item_type) values (1,'Kertas A4',2,100000,'konsumtif');
 -- direct status hack must fail
 \set ON_ERROR_STOP 0
